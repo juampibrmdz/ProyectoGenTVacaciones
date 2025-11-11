@@ -1,5 +1,5 @@
 🧭 Plataforma de Gestión de Vacaciones
-💻 Proyecto desarrollado por Juan Pablo Bermúdez
+💻 Proyecto desarrollado por Juan Pablo Bermúdez, Cafa Joaquin
 📋 Descripción general
 
 La Plataforma de Gestión de Vacaciones es un sistema web diseñado para optimizar la administración de solicitudes, aprobaciones y control de períodos vacacionales de los empleados dentro de una organización.
