@@ -1,0 +1,375 @@
+/* === Reset === */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  transition: all 0.2s ease-in-out;
+}
+
+/* === Login === */
+.login-body {
+  background: linear-gradient(135deg, #004aad, #0084ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  width: 320px;
+  text-align: center;
+}
+
+.logo {
+  margin-bottom: 1.5rem;
+  color: #004aad;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 0.3rem;
+  outline: none;
+}
+
+.btn {
+  width: 100%;
+  padding: 0.7rem;
+  background: #004aad;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #0063e0;
+}
+
+.error-msg {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+/* === Panel principal === */
+header {
+  background: #004aad;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  height: calc(100vh - 70px);
+}
+
+.sidebar {
+  width: 250px;
+  background: #f5f5f5;
+  border-right: 2px solid #ddd;
+  padding-top: 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin: 0.5rem 0;
+}
+
+.sidebar ul li a {
+  display: block;
+  padding: 0.8rem 1rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  border-left: 4px solid transparent;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  background: #e6f0ff;
+  border-left: 4px solid #004aad;
+}
+
+.sidebar ul li a.active {
+  background: #004aad;
+  color: white;
+  border-left: 4px solid #002b75;
+}
+
+main {
+    background: #f8faff;
+  flex: 1;
+  padding: 2rem;
+}
+
+.btn-logout {
+  background: #fff;
+  color: #004aad;
+  border: 2px solid #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-logout:hover {
+  background: #0063e0;
+  color: #fff;
+}
+
+/* === Formulario Solicitud de Vacaciones === */
+.formulario {
+  background: #fff;
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  max-width: 500px;
+}
+
+.formulario .input-group {
+  margin-bottom: 1rem;
+}
+
+.formulario label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.formulario textarea {
+  resize: vertical;
+}
+
+.formulario button {
+  width: 100%;
+  background: #004aad;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.formulario button:hover {
+  background: #0063e0;
+}
+/* === Tabla de solicitudes === */
+.tabla-solicitudes {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.tabla-solicitudes th, .tabla-solicitudes td {
+  padding: 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.tabla-solicitudes th {
+  background: #004aad;
+  color: white;
+}
+
+.tabla-solicitudes tr:hover {
+  background: #f4f8ff;
+}
+.tabla-solicitudes tr:nth-child(even) {
+  background: #fafafa;
+}
+.tabla-solicitudes tr:hover td {
+  background: #f0f6ff;
+}
+/* === Panel de administración === */
+.admin-content {
+  padding: 2rem;
+}
+
+.tabla-solicitudes button {
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 0.7rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-aprobar {
+  background: #00c853;
+  color: white;
+}
+
+.btn-aprobar:hover {
+  background: #009624;
+}
+
+.btn-rechazar {
+  background: #d50000;
+  color: white;
+}
+
+.btn-rechazar:hover {
+  background: #a00000;
+}
+
+/* === Estados === */
+.estado {
+  font-weight: 600;
+  text-transform: capitalize;
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+}
+
+.estado-pendiente {
+  background: #fff3cd;
+  color: #8a6d3b;
+}
+
+.estado-aprobada {
+  background: #d4edda;
+  color: #155724;
+}
+
+.estado-rechazada {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* === Botones activos === */
+.btn-aprobar.activo {
+  background: #00c853;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(0, 200, 83, 0.5);
+}
+
+.btn-rechazar.activo {
+  background: #d50000;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(213, 0, 0, 0.5);
+}
+
+/* === Contadores === */
+.resumen {
+  margin-bottom: 1rem;
+}
+.badge {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #fff;
+}
+.badge.total { background: #004aad; }
+.badge.pendientes { background: #004aad; }
+.badge.aprobadas { background: #004aad; }
+.badge.rechazadas { background: #004aad; }
+
+/* === Filtros === */
+.filtros {
+  margin-bottom: 1rem;
+}
+.btn-filtro {
+  background: #f1f1f1;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 5px;
+}
+.btn-filtro:hover {
+  background: #e0e0e0;
+}
+.btn-filtro.activo {
+  background: #004aad;
+  color: white;
+  border-color: #004aad;
+}
+
+.notificacion {
+  animation: fadeIn 0.6s ease;
+  border-left: 6px solid #004aad;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.resumen-empleado {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.resumen-empleado p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.resumen-empleado strong {
+  color: #004aad;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 2px solid #ddd;
+  }
+  .formulario {
+    width: 100%;
+  }
+  .tabla-solicitudes th, .tabla-solicitudes td {
+    font-size: 0.85rem;
+    padding: 0.6rem;
+  }
+}

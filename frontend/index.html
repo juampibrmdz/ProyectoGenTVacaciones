@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel | Gestión de Vacaciones</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Gestión de Vacaciones</h1>
+    <button id="logoutBtn" class="btn-logout">Cerrar sesión</button>
+  </header>
+
+  <div class="container">
+    <nav class="sidebar">
+      <ul>
+        <li><a href="#" id="solicitar">Solicitar Vacaciones</a></li>
+        <li><a href="#" id="misSolicitudes">Mis Solicitudes</a></li>
+        <li><a href="#" id="reportes" style="display:none">Reportes</a></li>
+        <li><a href="#" id="config" style="display:none">Configuración</a></li>
+      </ul>
+    </nav>
+
+    <main id="mainContent">
+      <h2 id="bienvenida"></h2>
+      <p>Seleccioná una opción del menú para comenzar.</p>
+      <div id="resumenEmpleado" class="resumen-empleado"></div>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
